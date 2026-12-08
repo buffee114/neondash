@@ -1,4 +1,4 @@
-# Neon Dash · 霓虹跃迁（macOS 原生版）
+# Neon Dash · 霓虹跃迁
 
 用 **Swift + SpriteKit** 写的原生 macOS 小游戏，Swift Package Manager 工程，无需 Xcode 工程文件，可在 Mac 或 **GitHub Actions 的 macOS runner** 上编译。
 
